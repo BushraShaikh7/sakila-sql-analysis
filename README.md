@@ -61,4 +61,4 @@ It is a sample database, not a real company, so the findings describe this data 
 
 ## About
 
-Built by Bushra as part of my move into data analysis. I am looking for a junior data analyst role. [LinkedIn link]
+Built by Bushra as part of my move into data analysis. I am looking for a junior data analyst role. [www.linkedin.com/in/bushra-shaikh-697b77207]
